@@ -1,0 +1,17 @@
+# Your organization's real values. Never commit these.
+config.yaml
+config.*.yaml
+!config.example.yaml
+
+# Output of configure.sh, which contains those same values
+build/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+__pycache__/
